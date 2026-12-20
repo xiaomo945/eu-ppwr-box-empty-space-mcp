@@ -11,7 +11,8 @@ Use the [free browser calculator](https://tryouraitools.com/tools/ppwr-void-fill
 **PPWR timing.** Article 24(1) sets a 50% ceiling for empty space in grouped, transport and ecommerce packaging from the later of 1 January 2030 and three years after the implementing acts under Article 24(2) enter into force. The tool is a planning screen; actual measurement and eligible exceptions depend on the applicable rules. See the [regulation](https://eur-lex.europa.eu/eli/reg/2025/40/oj/eng) and [Commission guidance](https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A52026XC03084).
 
 - **Free Zero-Upload Browser Tools**: [EU PPWR Void-Fill Box Auditor](https://tryouraitools.com/tools/ppwr-void-fill-auditor/) · [FBA 60-Day Reimbursement Auditor](https://tryouraitools.com/tools/fba-reimbursement-auditor/) · [Compliance Hub](https://tryouraitools.com/kit/)
-- **Offline Compliance Packs (One-Time Commercial License)**: [**FBA 60-Day Reimbursement + EU PPWR Kit ($59 Gumroad)**](https://9062378722276.gumroad.com/l/2027-fba-60day-reimbursement-eu-ppwr-kit) · [EU GPSR + PPWR Compliance Pack (Gumroad)](https://9062378722276.gumroad.com/l/eu-gpsr-ppwr-compliance-pack)
+- **Browser calculator upgrade:** The calculator page lists the optional **PPWR24 Guard Pro (VF1)** at $59 one-time. Use that page for the feature list and checkout.
+- **Offline downloads:** The [FBA reimbursement and PPWR box audit kit ($59)](https://9062378722276.gumroad.com/l/2027-fba-60day-reimbursement-eu-ppwr-kit) is a separate Gumroad ZIP. The [GPSR and PPWR seller reference pack ($19)](https://9062378722276.gumroad.com/l/eu-gpsr-ppwr-compliance-pack) contains multilingual CSV tables and listing snippets.
 
 ## Quick Install in Claude Code / Claude Desktop / Cursor (`mcp.json`)
 
@@ -42,7 +43,7 @@ node src/main.mjs --mcp-stdio
 
 ## Offline Compliance Kits & Notice
 
-- Offline EU Compliance Suites ($59 PPWR / $49–$149 Vaults): https://tryouraitools.com/kit/
+- Compare available tools and confirm the exact product scope before checkout.
 - This dimensional estimate supports carton selection. Confirm tool outputs against the applicable Article 24 methodology before using them as compliance evidence.
 
 ## Local Verification
